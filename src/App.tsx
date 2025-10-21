@@ -6,6 +6,7 @@ import { DecryptionKeyDisplay } from "./components/DecryptionKeyDisplay";
 import { TestEncryptDecrypt } from "./components/TestEncryptDecrypt";
 import { DoubleEncryptionFlow } from "./components/DoubleEncryptionFlow";
 import { DoubleDecryptionFlow } from "./components/DoubleDecryptionFlow";
+import mentalPokerLogo from "./assets/mental poker.png";
 import "./App.css";
 
 function App() {
@@ -203,7 +204,41 @@ function App() {
 
   return (
     <div className="container">
+      <div className="logo-container">
+        <img src={mentalPokerLogo} alt="Mental Poker Logo" className="logo" />
+      </div>
       <h1>Mental Poker</h1>
+
+      {/* Introduction Section */}
+      <div className="section intro-section">
+        <h2>Interactive Cryptography Notebook</h2>
+        <p>
+          <strong>Mental Poker</strong> is a cryptographic protocol that allows
+          two or more players to play a fair game of poker over a distance
+          without a trusted third party. Using commutative encryption, players
+          can shuffle and deal cards in a way that prevents cheating while
+          keeping each player's hand secret until revealed.
+        </p>
+        <p>
+          This interactive notebook demonstrates the core cryptographic
+          principles behind Mental Poker using modular exponentiation. You can
+          explore how commutative encryption allows multiple parties to encrypt
+          and decrypt messages in any order while arriving at the same result.
+        </p>
+        <p className="paper-reference">
+          📄 This is a companion tool to the paper:{" "}
+          <a
+            href="https://people.csail.mit.edu/rivest/pubs/SRA81.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="paper-link"
+          >
+            "Mental Poker" by Shamir, Rivest, and Adleman (1981)
+          </a>{" "}
+          - Follow along with the paper to understand the mathematical
+          foundations and security properties of the protocol.
+        </p>
+      </div>
 
       <div className="section prime-form">
         <div className="form-group">
